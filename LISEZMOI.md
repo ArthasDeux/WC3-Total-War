@@ -1,3 +1,5 @@
+<p align="center"><img src="images/logo.png" width="260" alt="WC3 Total War"></p>
+
 # WC3 Total War : la campagne de Lordaeron
 
 *Le Lordaeron de Warcraft III, jouable dans Total War: WARHAMMER III : sa carte, ses peuples, ses héros, ses sorts, ses voix et sa musique.*
