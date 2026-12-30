@@ -72,6 +72,46 @@ WC3 Total War met Warcraft III dans Total War: WARHAMMER III. Tu commandes des a
 - Les portraits de 2002 bougent et parlent quand tu choisis une unité.
 - Le Fléau se joue en bataille personnalisée, avec Arthas, Anub'arak, Sylvanas et le Roi-liche.
 
+## Les champs de bataille
+
+![Arthas face à la Horde, dans les plaines de Lordaeron](images/champs_plaine.jpg)
+
+*Arthas face à la Horde, dans les plaines de Lordaeron*
+
+![Le château d'Argelaine](images/champs_argelaine.jpg)
+
+*Le château d'Argelaine*
+
+![La neige d'Alterac](images/champs_neige.jpg)
+
+*La neige d'Alterac*
+
+![La forêt de Zul'Aman](images/champs_foret.jpg)
+
+*La forêt de Zul'Aman*
+
+![Dans les murs de Stratholme](images/champs_stratholme.jpg)
+
+*Dans les murs de Stratholme*
+
+![Dalaran et ses toits violets](images/champs_dalaran.jpg)
+
+*Dalaran et ses toits violets*
+
+![Zul'Aman, la ville des trolls](images/champs_zul_aman.jpg)
+
+*Zul'Aman, la ville des trolls*
+
+![Gilnéas, la nuit](images/champs_gilneas.jpg)
+
+*Gilnéas, la nuit*
+
+- L'herbe, les arbres, les rochers, la neige, l'eau et le ciel viennent de Warcraft III.
+- Les villes ont aussi ses couleurs : toits bleus chez les humains, violets à Dalaran, temples d'argile à Zul'Aman.
+- La forme des maisons et du terrain reste celle de Total War : une bataille se joue comme d'habitude.
+- Toutes les batailles du jeu ont ce style, tant que le mod est là.
+- Les photos de batailles au-dessus sont un peu plus vieilles : elles ont encore le sol de Total War.
+
 ## La campagne
 
 ![La capitale de Lordaeron et son lac](images/carte_capitale.jpg)
@@ -143,8 +183,8 @@ WC3 Total War met Warcraft III dans Total War: WARHAMMER III. Tu commandes des a
 
 - **Total War: WARHAMMER III** (Steam).
 - **Warcraft III** (Battle.net, la version actuelle) : il contient encore les modèles de 2002.
-- Windows 10 ou 11, 5 Go de place libre, et internet.
-- Les voix sont celles de TON Warcraft III, dans sa langue. Les textes du mod sont en français ou en anglais.
+- Windows 10 ou 11, 6 Go de place libre, et internet.
+- Les voix sont celles de TON Warcraft III, dans sa langue. Le Roi-liche parle français si World of Warcraft est installé en français sur ton PC ; sinon, il parle anglais. Les textes du mod sont en français ou en anglais.
 
 ## Installer en 3 clics
 
@@ -171,7 +211,7 @@ Non. Le mod se retire tout seul quand tu quittes le jeu. WARHAMMER III redevient
 
 **Y a-t-il des fichiers des jeux dans le téléchargement ?**
 
-Non, aucun. Le mod se fabrique sur ton PC, à partir de tes deux jeux. Il faut donc les avoir.
+Aucun de tes deux jeux. Une seule chose vient d'ailleurs : les 19 répliques anglaises du Roi-liche, la voix de World of Warcraft (Blizzard), partagée par LazZ sur Hive Workshop. Tout le reste se fabrique sur ton PC, à partir de tes deux jeux. Il faut donc les avoir.
 
 **Windows montre un écran bleu. C'est grave ?**
 
@@ -183,7 +223,11 @@ C'est le « Contrôle intelligent des applications » de Windows 11 (Smart App C
 
 **Et les nouvelles versions ?**
 
-Le lanceur regarde sur GitHub s'il y en a une, et l'installe tout seul. Il n'envoie rien sans toi.
+Le lanceur regarde sur GitHub s'il y en a une, et l'installe tout seul.
+
+**Le lanceur envoie quelque chose ?**
+
+Un seul chiffre : quand le jeu tourne avec le mod, il ajoute 1 à un compteur sur GitHub. Je vois combien de personnes jouent, et rien d'autre : aucun nom, rien sur toi. Pour dire non : clique sur **Aide** dans le lanceur et décoche la case. Le reste ne part que si tu l'écris toi-même dans **Idées et bugs**.
 
 **Il me faut des DLC ?**
 
@@ -203,7 +247,7 @@ Dans le lanceur, ouvre l'onglet **Idées et bugs**, écris ce qui ne va pas et c
 
 ## À savoir
 
-- C'est une première version. Il reste sûrement des bugs : dis-les-moi !
+- Le mod est jeune. Il reste sûrement des bugs : dis-les-moi !
 - Quatre unités n'ont pas de modèle de 2002 dans Warcraft III : elles en ont un plus récent.
 - Après une nouvelle version, commence une nouvelle campagne.
 - Le mod a été fait et essayé avec des jeux en français. Dans une autre langue, dis-moi si tout va bien.
@@ -211,7 +255,8 @@ Dans le lanceur, ouvre l'onglet **Idées et bugs**, écris ce qui ne va pas et c
 ## Merci à
 
 - **Kwaliti** (Hive Workshop) : le modèle et l'icône du Roi-liche. [Sa page](https://www.hiveworkshop.com/threads/the-lich-king.154837/).
-- **Blizzard Entertainment** : tous les autres modèles, sons et images de Warcraft III.
+- **LazZ** (Hive Workshop) : la voix du Roi-liche, tirée de World of Warcraft. [Lich King Soundset](https://www.hiveworkshop.com/threads/lich-king-soundset.333886/).
+- **Blizzard Entertainment** : la voix du Roi-liche dans World of Warcraft, et tous les autres modèles, sons et images de Warcraft III.
 - **Ladislav Zezula** (CascLib) et les schémas de **RPFM** : licence MIT.
 - Le code et beaucoup de textes ont été écrits avec l'aide d'une IA. L'affiche et quelques icônes de menus aussi.
 

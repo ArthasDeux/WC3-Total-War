@@ -72,6 +72,46 @@ WC3 Total War brings Warcraft III into Total War: WARHAMMER III. Lead whole armi
 - The 2002 portraits move and talk when you select a unit.
 - The Scourge is playable in custom battles, with Arthas, Anub'arak, Sylvanas and the Lich King.
 
+## The battlefields
+
+![Arthas facing the Horde, in the plains of Lordaeron](images/champs_plaine.jpg)
+
+*Arthas facing the Horde, in the plains of Lordaeron*
+
+![Silverlaine Keep](images/champs_argelaine.jpg)
+
+*Silverlaine Keep*
+
+![The snows of Alterac](images/champs_neige.jpg)
+
+*The snows of Alterac*
+
+![The forest of Zul'Aman](images/champs_foret.jpg)
+
+*The forest of Zul'Aman*
+
+![Inside the walls of Stratholme](images/champs_stratholme.jpg)
+
+*Inside the walls of Stratholme*
+
+![Dalaran and its violet roofs](images/champs_dalaran.jpg)
+
+*Dalaran and its violet roofs*
+
+![Zul'Aman, the trolls' town](images/champs_zul_aman.jpg)
+
+*Zul'Aman, the trolls' town*
+
+![Gilneas by night](images/champs_gilneas.jpg)
+
+*Gilneas by night*
+
+- The grass, trees, rocks, snow, water and sky come from Warcraft III.
+- The towns wear its colours too: blue roofs for the humans, violet in Dalaran, clay temples in Zul'Aman.
+- The shapes of the houses and of the land are still Total War's: battles play as usual.
+- Every battle of the game has this look, as long as the mod is on.
+- The battle photos above are a little older: they still show Total War's ground.
+
 ## The campaign
 
 ![The capital of Lordaeron and its lake](images/carte_capitale.jpg)
@@ -143,8 +183,8 @@ WC3 Total War brings Warcraft III into Total War: WARHAMMER III. Lead whole armi
 
 - **Total War: WARHAMMER III** (Steam).
 - **Warcraft III** (Battle.net, the current version): it still contains the 2002 models.
-- Windows 10 or 11, 7 GB of free space, and internet.
-- The voices are those of YOUR Warcraft III, in its language. The mod's texts are in English or French.
+- Windows 10 or 11, 8 GB of free space, and internet.
+- The voices are those of YOUR Warcraft III, in its language. The Lich King speaks English, or French if the mod and your World of Warcraft are in French. The mod's texts are in English or French.
 
 ## Install in 3 clicks
 
@@ -171,7 +211,7 @@ No. The mod takes itself out when you quit the game. WARHAMMER III goes back to 
 
 **Does the download hold any of the games' files?**
 
-No, none. The mod is built on your PC from your two games. So you need to own them.
+None from your two games. Only one thing comes from elsewhere: the Lich King's 19 English voice lines, his World of Warcraft voice (Blizzard), shared by LazZ on Hive Workshop. Everything else is built on your PC from your two games. So you need to own them.
 
 **Windows shows a blue screen. Is it serious?**
 
@@ -183,7 +223,11 @@ That is Windows 11's Smart App Control. It refuses every small program without a
 
 **What about new versions?**
 
-The launcher looks on GitHub for one, and installs it by itself. It sends nothing without you.
+The launcher looks on GitHub for one, and installs it by itself.
+
+**Does the launcher send anything?**
+
+One number only: when the game runs with the mod, it adds 1 to a counter on GitHub. I see how many people play, and nothing else: no name, nothing about you. To say no: click **Help** in the launcher and untick the box. Anything else leaves only when you write it yourself in **Ideas & Bugs**.
 
 **Do I need DLCs?**
 
@@ -204,7 +248,7 @@ In the launcher, open the **Ideas & Bugs** tab, write what is wrong and click **
 ## Good to know
 
 - The pictures above come from the French version of the game.
-- This is a first version. There are surely bugs left: tell me about them!
+- The mod is young. There are surely bugs left: tell me about them!
 - Four units have no 2002 model in Warcraft III: they use a newer one.
 - After a new version, start a new campaign.
 - The mod was made and tried with both games in French. In another language, tell me if all goes well.
@@ -212,7 +256,8 @@ In the launcher, open the **Ideas & Bugs** tab, write what is wrong and click **
 ## Thanks to
 
 - **Kwaliti** (Hive Workshop): the Lich King's model and icon. [The model's page](https://www.hiveworkshop.com/threads/the-lich-king.154837/).
-- **Blizzard Entertainment**: all the other Warcraft III models, sounds and pictures.
+- **LazZ** (Hive Workshop): the Lich King's voice, from World of Warcraft. [Lich King Soundset](https://www.hiveworkshop.com/threads/lich-king-soundset.333886/).
+- **Blizzard Entertainment**: the Lich King's voice in World of Warcraft, and all the other Warcraft III models, sounds and pictures.
 - **Ladislav Zezula** (CascLib) and the **RPFM** schemas: MIT licence.
 - The code and many of the texts were written with the help of AI. The poster and some menu icons were made with it too.
 
